@@ -7,6 +7,16 @@ This repository contains two complete implementations of a simple authentication
 
 Both applications provide the same functionality with modern web technologies and best practices.
 
+## 🔗 GitHub Repository
+
+**Repository URL:** [https://github.com/kshivashankarprasad024/Wipro_TalentNext_Task-1](https://github.com/kshivashankarprasad024/Wipro_TalentNext_Task-1)
+
+Clone the repository:
+```bash
+git clone https://github.com/kshivashankarprasad024/Wipro_TalentNext_Task-1.git
+cd Wipro_TalentNext_Task-1
+```
+
 ## 🚀 Features
 
 - **User Registration** - Sign up with name, email, and password
@@ -20,7 +30,7 @@ Both applications provide the same functionality with modern web technologies an
 ## 📁 Project Structure
 
 ```
-wip/
+Wipro_TalentNext_Task-1/
 ├── nodejs-auth/           # Node.js + Express implementation
 │   ├── server.js          # Main server file
 │   ├── package.json       # Dependencies and scripts
@@ -222,15 +232,3 @@ Feel free to submit issues, create pull requests, or suggest improvements for ei
 ## 📄 License
 
 MIT License - feel free to use these implementations as a starting point for your own projects.
-
-## 🎯 Next Steps
-
-Consider adding these features:
-- Email verification during signup
-- Password reset functionality
-- Role-based authorization (admin, user, etc.)
-- OAuth integration (Google, GitHub, etc.)
-- Two-factor authentication (2FA)
-- Account lockout after failed attempts
-- Password strength requirements
-- Session management improvements
